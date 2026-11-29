@@ -1,7 +1,29 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "student": [],
   "recent": [
+    {
+      "id": "SFO00005506",
+      "title": "Technical Programmer",
+      "city": "San Francisco",
+      "state": "California",
+      "country": "United States",
+      "category": "Aircraft Maintenance and Support",
+      "level": "5",
+      "posted": "2026-11-28",
+      "url": "https://careers.united.com/us/en/job/SFO00005506"
+    },
+    {
+      "id": "WHQ00027070",
+      "title": "Senior Planner - EA Materials",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "category": "Aircraft Maintenance and Support",
+      "level": "5",
+      "posted": "2026-11-28",
+      "url": "https://careers.united.com/us/en/job/WHQ00027070"
+    },
     {
       "id": "SFO00005492",
       "title": "Facilities Utility Specialist",
@@ -111,28 +133,6 @@
       "level": "Line/Hourly",
       "posted": "2026-11-25",
       "url": "https://careers.united.com/us/en/job/DEN00006923"
-    },
-    {
-      "id": "OPB00001028",
-      "title": "Analyst - Air Traffic Strategy Operations",
-      "city": "Arlington Heights",
-      "state": "Illinois",
-      "country": "United States",
-      "category": "Corporate",
-      "level": "6",
-      "posted": "2026-11-25",
-      "url": "https://careers.united.com/us/en/job/OPB00001028"
-    },
-    {
-      "id": "WHQ00027144",
-      "title": "Senior Specialist - Safety Strategy & Compliance",
-      "city": "Chicago",
-      "state": "Illinois",
-      "country": "United States",
-      "category": "Corporate",
-      "level": "5",
-      "posted": "2026-11-25",
-      "url": "https://careers.united.com/us/en/job/WHQ00027144"
     }
   ]
 }
