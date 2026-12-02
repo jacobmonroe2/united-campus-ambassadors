@@ -1,17 +1,83 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "student": [],
   "recent": [
     {
-      "id": "DEN00006923",
-      "title": "Facilities Maintenance Utility Specialist- Denver International Airport",
-      "city": "Denver",
-      "state": "Colorado",
+      "id": "WHQ00027101",
+      "title": "Developer - Information Technology",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "category": "Digital Technology",
+      "level": "5",
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/WHQ00027101"
+    },
+    {
+      "id": "WHQ00026584",
+      "title": "Senior Graph Developer - Application Development",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "category": "Digital Technology",
+      "level": "4",
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/WHQ00026584"
+    },
+    {
+      "id": "ORD00003689",
+      "title": "Supervisor - Ramp Service Airport Operations",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "category": "Corporate",
+      "level": "6",
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/ORD00003689"
+    },
+    {
+      "id": "CLE00000765",
+      "title": "Storekeeper / Material Handler - Full Time",
+      "city": "Cleveland",
+      "state": "Ohio",
       "country": "United States",
       "category": "At the Airport",
       "level": "Line/Hourly",
-      "posted": "2026-11-30",
-      "url": "https://careers.united.com/us/en/job/DEN00006923"
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/CLE00000765"
+    },
+    {
+      "id": "WHQ00027159",
+      "title": "Engineer- Aircraft Systems",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "category": "Aircraft Maintenance and Support",
+      "level": "6",
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/WHQ00027159"
+    },
+    {
+      "id": "EWR00004673",
+      "title": "Facilities Maintenance Technician (Building Engineer) $10,000 Sign on Bonus",
+      "city": "Newark",
+      "state": "New Jersey",
+      "country": "United States",
+      "category": "At the Airport",
+      "level": "Line/Hourly",
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/EWR00004673"
+    },
+    {
+      "id": "IAD00001987",
+      "title": "Facilities Maintenance Technician (Building Engineer) - $10,000 Sign on Bonus",
+      "city": "Dulles",
+      "state": "Virginia",
+      "country": "United States",
+      "category": "At the Airport",
+      "level": "Line/Hourly",
+      "posted": "2026-12-01",
+      "url": "https://careers.united.com/us/en/job/IAD00001987"
     },
     {
       "id": "DEN00006798",
@@ -67,72 +133,6 @@
       "level": "5",
       "posted": "2026-11-28",
       "url": "https://careers.united.com/us/en/job/SFO00005506"
-    },
-    {
-      "id": "WHQ00027070",
-      "title": "Senior Planner - EA Materials",
-      "city": "Chicago",
-      "state": "Illinois",
-      "country": "United States",
-      "category": "Aircraft Maintenance and Support",
-      "level": "5",
-      "posted": "2026-11-28",
-      "url": "https://careers.united.com/us/en/job/WHQ00027070"
-    },
-    {
-      "id": "SFO00005492",
-      "title": "Facilities Utility Specialist",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States",
-      "category": "At the Airport",
-      "level": "Line/Hourly",
-      "posted": "2026-11-27",
-      "url": "https://careers.united.com/us/en/job/SFO00005492"
-    },
-    {
-      "id": "ORD00003574",
-      "title": "Ramp Training Instructor",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States",
-      "category": "Corporate",
-      "level": "6",
-      "posted": "2026-11-27",
-      "url": "https://careers.united.com/us/en/job/ORD00003574"
-    },
-    {
-      "id": "WHQ00027096",
-      "title": "Senior .NET Developer - Information Technology",
-      "city": "Chicago",
-      "state": "Illinois",
-      "country": "United States",
-      "category": "Digital Technology",
-      "level": "4",
-      "posted": "2026-11-27",
-      "url": "https://careers.united.com/us/en/job/WHQ00027096"
-    },
-    {
-      "id": "OPB00001029",
-      "title": "Aircraft Router",
-      "city": "Arlington Heights",
-      "state": "Illinois",
-      "country": "United States",
-      "category": "Corporate",
-      "level": "6",
-      "posted": "2026-11-25",
-      "url": "https://careers.united.com/us/en/job/OPB00001029"
-    },
-    {
-      "id": "DEN00006965",
-      "title": "Senior Specialist - Environmental Operations",
-      "city": "Denver",
-      "state": "Colorado",
-      "country": "United States",
-      "category": "Corporate",
-      "level": "5",
-      "posted": "2026-11-25",
-      "url": "https://careers.united.com/us/en/job/DEN00006965"
     }
   ]
 }
