@@ -1,7 +1,18 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "student": [],
   "recent": [
+    {
+      "id": "WHQ00026827",
+      "title": "Developer - Java, Spring Boot",
+      "city": "Chicago",
+      "state": "Illinois",
+      "country": "United States",
+      "category": "Digital Technology",
+      "level": "5",
+      "posted": "2026-12-02",
+      "url": "https://careers.united.com/us/en/job/WHQ00026827"
+    },
     {
       "id": "WHQ00027101",
       "title": "Developer - Information Technology",
@@ -122,17 +133,6 @@
       "level": "3",
       "posted": "2026-11-30",
       "url": "https://careers.united.com/us/en/job/ORD00003737"
-    },
-    {
-      "id": "SFO00005506",
-      "title": "Technical Programmer",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States",
-      "category": "Aircraft Maintenance and Support",
-      "level": "5",
-      "posted": "2026-11-28",
-      "url": "https://careers.united.com/us/en/job/SFO00005506"
     }
   ]
 }
