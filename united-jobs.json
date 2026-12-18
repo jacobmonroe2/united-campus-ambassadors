@@ -1,5 +1,17 @@
 {
-  "updated": "2026-12-17",
-  "student": [],
+  "updated": "2026-12-18",
+  "student": [
+    {
+      "id": "GGN00002711",
+      "title": "Intern - Data Analytics",
+      "city": "Gurgaon",
+      "state": "Haryāna",
+      "country": "India",
+      "category": "Corporate",
+      "level": "0",
+      "posted": "2026-12-18",
+      "url": "https://careers.united.com/us/en/job/GGN00002711"
+    }
+  ],
   "recent": []
 }
